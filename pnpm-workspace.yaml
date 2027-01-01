@@ -1,0 +1,7 @@
+packages:
+  - .
+
+pmOnFail: ignore
+
+onlyBuiltDependencies:
+  - esbuild
